@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply online for hostel accommodation.">
+  <title>Apply | University Hostel Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Hostel Management logo"><span>UniHostel</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="apply.html" class="active">Apply</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner"><h1>Hostel Application</h1><p>Fill in your details to request a room</p></section>
+    <section class="container" style="max-width:700px;">
+      <form method="post" action="save_application.php">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name"  required>
+        <label for="roll">University Roll No.</label>
+        <input type="text" id="roll" name="roll"  required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email"  required>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="03001234567" required>
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="16" max="40" required>
+        <label for="dept">Department</label>
+        <select id="dept" name="dept" required><option value="">-- Select --</option><option>Computer Science</option><option>Business Administration</option><option>Engineering</option><option>Education</option></select>
+        <label for="semester">Semester</label>
+        <select id="semester" name="semester" required><option value="">-- Select --</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+        <label for="roomtype">Preferred Room Type</label>
+        <select id="roomtype" name="roomtype" required><option value="">-- Select --</option><option>Single</option><option>Double</option><option>Triple</option></select>
+        <label for="checkin">Check-in Date</label>
+        <input type="date" id="checkin" name="checkin"  required>
+        <label for="guardian">Guardian Name</label>
+        <input type="text" id="guardian" name="guardian"  required>
+        <label for="gphone">Guardian Phone</label>
+        <input type="tel" id="gphone" name="gphone"  required>
+        <label for="address">Home Address</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+        <label class="check-label"><input type="checkbox" name="agree" required> I agree to follow the hostel rules</label>
+        <br><br><button type="submit" class="btn">Submit Application</button>
+        <div class="success-msg">Application submitted! The warden will contact you soon.</div>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 University Hostel Management | All Rights Reserved</p></footer>
+  <script>
+  // Past dates cannot be selected in the check-in calendar
+  document.getElementById('checkin').min = new Date().toISOString().split('T')[0];
+</script>
+</body>
+</html>

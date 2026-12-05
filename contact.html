@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the hostel administration or leave a review.">
+  <title>Contact &amp; Review | University Hostel Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Hostel Management logo"><span>UniHostel</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner"><h1>Contact Us / Review</h1><p>Your feedback helps us improve</p></section>
+    <section class="container" style="max-width:700px;">
+      <form method="post" action="review.php">
+        <label for="cname">Name</label>
+        <input type="text" id="cname" name="cname"  required>
+        <label for="cmail">Email</label>
+        <input type="email" id="cmail" name="cmail"  required>
+        <label for="cage">Age</label>
+        <input type="number" id="cage" name="cage" min="10" max="90" required>
+        <label for="cno">Contact No</label>
+        <input type="tel" id="cno" name="cno"  required>
+        <label for="cedu">Education</label>
+        <input type="text" id="cedu" name="cedu"  required>
+        <label for="cprof">Profession</label>
+        <input type="text" id="cprof" name="cprof"  required>
+        <label for="hear">How did you hear about us?</label>
+        <select id="hear" name="hear" required><option value="">-- Select --</option><option>University Website</option><option>Friend / Senior</option><option>Social Media</option><option>Other</option></select>
+        <label>Would you visit again?</label>
+        <div class="radio-group"><label><input type="radio" name="visit" value="yes" checked> Yes</label><label><input type="radio" name="visit" value="maybe"> Maybe</label><label><input type="radio" name="visit" value="no"> No</label></div>
+        <label for="comment">Comment</label>
+        <textarea id="comment" name="comment" rows="4" required></textarea>
+        <label class="check-label"><input type="checkbox" name="newsletter"> Sign me up for email updates</label>
+        <br><br><button type="submit" class="btn">Submit</button>
+        <div class="success-msg">Thank you! Your message has been received.</div>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 University Hostel Management | All Rights Reserved</p></footer>
+</body>
+</html>

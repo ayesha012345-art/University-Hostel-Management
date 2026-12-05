@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse hostel rooms by type, block and availability.">
+  <title>Rooms | University Hostel Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Hostel Management logo"><span>UniHostel</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html" class="active">Rooms</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner"><h1>Rooms</h1><p>Search by room number, type and block</p></section>
+    <section class="container">
+      <div class="filter-bar">
+        <input type="text" id="searchBox" placeholder="Search room no. (e.g. 101)" aria-label="Search room number">
+        <select id="typeFilter" aria-label="Room type"><option value="all">All Types</option><option value="single">Single</option><option value="double">Double</option><option value="triple">Triple</option></select>
+        <select id="blockFilter" aria-label="Block"><option value="all">All Blocks</option><option value="a">Block A</option><option value="b">Block B</option><option value="c">Block C</option></select>
+      </div>
+      <div class="grid" id="roomList">
+        <article class="card room-card" data-type="single" data-block="a"><img src="images/room-single.jpg" alt="Single occupancy room"><h3>Room 101</h3><p class="meta">Block A | Single | PKR 15,000 / month</p><span class="badge available">Available</span></article>
+        <article class="card room-card" data-type="double" data-block="a"><img src="images/room-double.jpg" alt="Double occupancy room"><h3>Room 102</h3><p class="meta">Block A | Double | PKR 9,000 / seat</p><span class="badge available">Available</span></article>
+        <article class="card room-card" data-type="triple" data-block="b"><img src="images/room-triple.jpg" alt="Triple occupancy room"><h3>Room 201</h3><p class="meta">Block B | Triple | PKR 6,500 / seat</p><span class="badge full">Full</span></article>
+        <article class="card room-card" data-type="double" data-block="b"><img src="images/room-double.jpg" alt="Double occupancy room"><h3>Room 202</h3><p class="meta">Block B | Double | PKR 9,000 / seat</p><span class="badge available">Available</span></article>
+        <article class="card room-card" data-type="single" data-block="c"><img src="images/room-single.jpg" alt="Single occupancy room"><h3>Room 301</h3><p class="meta">Block C | Single | PKR 15,000 / month</p><span class="badge full">Full</span></article>
+        <article class="card room-card" data-type="triple" data-block="c"><img src="images/room-triple.jpg" alt="Triple occupancy room"><h3>Room 302</h3><p class="meta">Block C | Triple | PKR 6,500 / seat</p><span class="badge available">Available</span></article>
+      </div>
+      <p id="noResult" class="error" style="display:none; text-align:center; font-size:1.1rem;">No rooms found. Try different filters.</p>
+    </section>
+    <section class="container"><h2 class="section-title">Fee Structure</h2><table><thead><tr><th>Room Type</th><th>Monthly Rent</th><th>Security Deposit</th><th>Mess Charges</th></tr></thead><tbody>
+<tr><td>Single</td><td>PKR 15,000</td><td>PKR 10,000</td><td>PKR 8,000</td></tr>
+<tr><td>Double</td><td>PKR 9,000</td><td>PKR 10,000</td><td>PKR 8,000</td></tr>
+<tr><td>Triple</td><td>PKR 6,500</td><td>PKR 10,000</td><td>PKR 8,000</td></tr></tbody></table></section>
+
+  </main>
+  <footer><p>&copy; 2026 University Hostel Management | All Rights Reserved</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
